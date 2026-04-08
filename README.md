@@ -14,11 +14,22 @@
 
 ---
 
-## 📸 Preview
+## 📸 Screenshots
 
-| Dashboard | 3D Model Interaction | AI Chatbot |
-|-----------|---------------------|------------|
-| Patient intake form → diagnosis panel | Click body parts → ripple + marker | DeepSeek medical chatbot |
+### Patient Intake Form
+![Intake Form](screenshots/01_intake_form.png)
+
+### Main Dashboard — 3D Body Model + Diagnosis Panel
+![Dashboard](screenshots/02_dashboard.png)
+
+### Body Part Click — Ripple Pulse + Diagnosis
+![Body Click](screenshots/03_body_click.png)
+
+### Multi-Point Symptom Tracking
+![Multi Tracking](screenshots/04_multi_tracking.png)
+
+### Dr. AI Medical Chatbot
+![Chatbot](screenshots/05_chatbot.png)
 
 ---
 
