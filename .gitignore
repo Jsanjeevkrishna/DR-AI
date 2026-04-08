@@ -1,0 +1,28 @@
+# Environment variables - NEVER commit these
+backend/.env
+frontend/.env
+.env
+
+# Node modules
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large model files (add to Git LFS if needed)
+# frontend/public/models/*.glb

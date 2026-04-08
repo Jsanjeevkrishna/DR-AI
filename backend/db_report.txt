@@ -1,0 +1,13 @@
+ALL DATABASES:
+  DB: admin
+  DB: ai-health-assistant
+  DB: code-editor
+  DB: config
+  DB: drAi
+  DB: editor
+  DB: ems_db
+  DB: foodreccipies
+  DB: local
+
+drAi > medicalimages count: 11
+Names: abdomen, chest, eye, female_pelvic, generic, hands, head, legs, male_pelvic, spine, stomach
